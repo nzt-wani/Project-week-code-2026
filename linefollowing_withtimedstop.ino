@@ -1,4 +1,4 @@
-v#include <LiquidCrystal.h>
+#include <LiquidCrystal.h>
 const int L=12,R=13,ENA=3,ENB=11,IN1=A1,IN2=A2,IN3=A3,IN4=A4;
 const int distanceread = 2;
 const int rs = 8, en = 9 , d4 = 4 , d5 = 5 , d6 = 6, d7 = 7;
